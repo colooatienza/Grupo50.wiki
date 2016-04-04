@@ -10,4 +10,7 @@ Esta es la página principal de la wiki del proyecto CouchInn. CouchInn es un pr
 
 ## Links
  [Reuniones](https://github.com/colooatienza/Grupo50/wiki/Reuniones)
+
  [Documentos](https://github.com/colooatienza/Grupo50/wiki/Documentos)
+
+ [Entregas](https://github.com/colooatienza/Grupo50/wiki/Entregas)
