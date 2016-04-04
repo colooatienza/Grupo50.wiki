@@ -6,5 +6,6 @@ Esta página reúne todas las notas sobre las reuniones y entrevistas con el cli
 
 Notas tomadas en las entrevistas: 
 
-Documento Final Entrevista: 
-Documento Final SRS:
+* Documento Final Entrevista: 
+
+* Documento Final SRS:
