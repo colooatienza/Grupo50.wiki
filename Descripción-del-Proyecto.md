@@ -1,6 +1,0 @@
--Descripcion del proyecto
--Miembros(nombres y roles)
-  -Matias Ruiz Cheylat
-  -Tomas Atienza
-  -Ivan Martincus
--Otra info relevante
