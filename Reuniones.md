@@ -2,10 +2,8 @@
 
 Esta página reúne todas las notas sobre las reuniones y entrevistas con el cliente.
 
-### Entrevista 22 de marzo
+* [ Documento Final 1° Entrevista](https://github.com/colooatienza/Grupo50/blob/master/e-01.docx)
 
-Notas tomadas en las entrevistas: 
+* [ Documento Final 2° Entrevista](https://github.com/colooatienza/Grupo50/blob/master/e-02.docx)
 
-* Documento Final Entrevista: 
-
-* Documento Final SRS:
+* [ Documento Final SRS](https://github.com/colooatienza/Grupo50/blob/master/SRS.odt)
