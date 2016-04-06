@@ -1,1 +1,1 @@
-![logo](https://github.com/colooatienza/Grupo50/branch/logo.png)
+![logo](https://github.com/colooatienza/Grupo50/blob/master/logo.png)
