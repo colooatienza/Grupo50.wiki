@@ -13,3 +13,13 @@ Cuestionario:
 Especificación de requerimientos:
 
 * [ Documento Final SRS](https://github.com/colooatienza/Grupo50/blob/master/SRS.odt)
+
+# Entrega 2: Semana 18 abril
+
+Modelo Conceptual:
+
+* [Diagrama Entidad-Relacion](https://github.com/colooatienza/Grupo50/blob/master/)
+
+Historias de Usuario:
+
+* [Proyecto en PivotalTracker](https://www.pivotaltracker.com/n/projects/1571805)
