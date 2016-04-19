@@ -18,7 +18,7 @@ Especificación de requerimientos:
 
 Modelo Conceptual:
 
-* [Diagrama Entidad-Relacion](https://github.com/colooatienza/Grupo50/blob/master/)
+* [Diagrama Entidad-Relacion](https://github.com/colooatienza/Grupo50/blob/master/der.png)
 
 Historias de Usuario:
 
