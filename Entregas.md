@@ -1,4 +1,4 @@
-# Entrega 1: Semana 4 abril
+# Entrega 1: Semana 4 de Abril
 
 Entrevistas:
 
@@ -14,7 +14,7 @@ Especificación de requerimientos:
 
 * [ Documento Final SRS](https://github.com/colooatienza/Grupo50/blob/master/SRS.odt)
 
-# Entrega 2: Semana 18 abril
+# Entrega 2: Semana 18 de Abril
 
 Modelo Conceptual:
 
@@ -23,3 +23,8 @@ Modelo Conceptual:
 Historias de Usuario:
 
 * [Proyecto en PivotalTracker](https://www.pivotaltracker.com/n/projects/1571805)
+# Entrega 3: Semana 2 de Mayo
+
+Planificación:
+
+* [Plan de Gestion de Proyecto](https://github.com/colooatienza/Grupo50/blob/master/pgp.doc)
