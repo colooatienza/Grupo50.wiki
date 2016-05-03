@@ -23,6 +23,7 @@ Modelo Conceptual:
 Historias de Usuario:
 
 * [Proyecto en PivotalTracker](https://www.pivotaltracker.com/n/projects/1571805)
+
 # Entrega 3: Semana 2 de Mayo
 
 Planificación:
