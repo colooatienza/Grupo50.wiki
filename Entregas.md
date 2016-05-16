@@ -29,3 +29,9 @@ Historias de Usuario:
 Planificación:
 
 * [Plan de Gestion de Proyecto](https://github.com/colooatienza/Grupo50/blob/master/pgp.doc)
+
+# Entrega 4: Semana 16 de Mayo
+
+* [Riesgos](https://github.com/colooatienza/Grupo50/blob/master/Riesgos.doc)
+
+* [Interfaz](https://github.com/colooatienza/Grupo50/blob/master/Interfaz.doc)
