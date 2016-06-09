@@ -6,7 +6,6 @@ Esta es la página principal de la wiki del proyecto CouchInn. CouchInn es un pr
 ## Miembros
 * Matías Ruiz Cheylat 
 * Tomás Atienza 
-* Iván Martincus
 
 ## Links
  [Reuniones](https://github.com/colooatienza/Grupo50/wiki/Reuniones)
@@ -14,3 +13,7 @@ Esta es la página principal de la wiki del proyecto CouchInn. CouchInn es un pr
  [Documentos](https://github.com/colooatienza/Grupo50/wiki/Documentos)
 
  [Entregas](https://github.com/colooatienza/Grupo50/wiki/Entregas)
+
+ [Demos](https://github.com/colooatienza/Grupo50/wiki/Demos)
+
+ [Scrums Diarios](https://github.com/colooatienza/Grupo50/wiki/Scrums-diarios)
