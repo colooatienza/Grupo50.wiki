@@ -51,3 +51,29 @@ ahora que tengo que hacer la historia "agregar couch" las ciudades son 28.000 y 
 tendria que descartar cuando selecciono provincia o poner un input text. Decidimos hacerlo recargando la pagina, ya que ningun integrante del equipo tiene conocimientos de Ajax y un input text traeria problemas al filtrar en el listado de Couchs.
 - Que datos del couch tienen que ser obligatorios?
 - Al aceptar/rechazar la solicitud de reserva, se le debe informar al viajero? Como?
+
+
+14 de Junio
+matiasruiz edited this page 2 minutes ago · 1 revision
+ Pages 7
+Home
+14 de Junio
+Demos
+Documentos
+Entregas
+Reuniones
+Scrums diarios
+ Add a custom sidebar
+Clone this wiki locally
+
+
+### Martes 14 de Junio
+En la reunión del 14 de Junio mostramos algunos avances hechos respecto a las historias de usuario para mostrar en la segunda Demo.
+
+-Lista de Couchs.
+
+-Filtrar un Couch.
+
+-Agregar un Couch.
+
+Las tres historias estaban sin completar porque los integrantes tuvimos algunas cuestiones a discutir y algunas consultas para resolver, las cuales fueron aclaradas durante la entrevista. Entre otras cosas los ayudantes nos remarcaron que no pongamos tanta atención a detalles menores puntuales respecto a cada historia, sino implementarlas y que funcione la parte básica de cada una para avanzar más rápido y llevar casi todas las historias desarrolladas para la semana que viene.
