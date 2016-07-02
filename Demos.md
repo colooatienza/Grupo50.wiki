@@ -43,8 +43,8 @@ Además nos corrigieron algunos detalles que vamos a corregir para la siguiente 
 *   Publicar o despublicar categorías de Couch  (rechazada por no funcionar)
 *   Solicitar un Couch (no funcionaba la fecha de inicio correctamente, causa de inconsistencias)
 *   Modificacion de un couch (no se podía acceder, falta del link)
-*     Calificar un usuario como viajero.
-*     Rechazar solicitud de reserva (esta historia y la anterior no tenían registros para probar).
+*   Calificar un usuario como viajero.
+*   Rechazar solicitud de reserva (esta historia y la anterior no tenían registros para probar).
  
  Causas en general que hicieron rechazar las historias fueron, diversas inconsistencias presentes en algunas consultas, altas y bajas a las tablas de las bases de datos Algunos inconvenientes con los links para acceder a las historias de usuario también causaron problemas., y falta de registros para probar historias en tiempo y forma. 
  -También nos hicieron algunas correcciones respecto a la prolijidad y diseño en algunos lugares del sitio., y nos recomendaron mostrar más cantidad de registros para cada tabla. Mínimo seis registros por cada tabla., de esta manera se puede validar con mas seguridad cada historia de usuario y se evalúa mejor la aplicación. 
