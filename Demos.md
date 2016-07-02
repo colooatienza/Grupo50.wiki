@@ -18,8 +18,7 @@ Además nos corrigieron algunos detalles que vamos a corregir para la siguiente 
 - No permitir que el usuario administrador se convierta en premium
 
 
-
-
+# 
 ### Demo 2
  
 
