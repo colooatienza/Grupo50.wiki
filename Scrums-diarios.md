@@ -92,3 +92,19 @@ Las tres historias estaban sin completar porque los integrantes tuvimos algunas 
 
 * Filtrar a mis Couchs (ya completo).
 
+### Martes 5 de Julio
+
+En este Scrum diario nos hicieron las siguientes correcciones:
+
+En modificar tipo poner boton volver.
+En el filtro se pueden ver todos tipos con couchs asociados vigentes 
+Agregar capacidad limite en el couch
+Mis solicitudes no anda
+Al agregar solicitud no deja cuando ya solicitaste!
+Cambiar ingresos por usuarios premium
+En los reportes, filtrar al clickear un boton, no automaticamente cuando elegis la fecha
+Arreglar listado de usuarios nuevos
+
+### Martes 12 de Julio
+
+La reunion del 12 de Junio basicamente lo que hicimos fue una predemo, mostramos todas las historias para la tercer demo y los ayudantes nos hicieron algunas correcciones, solo detalles, que vamos a arreglar para la demo final.
