@@ -97,12 +97,12 @@ Las tres historias estaban sin completar porque los integrantes tuvimos algunas 
 En este Scrum diario nos hicieron las siguientes correcciones:
 
 En modificar tipo poner boton volver.
-En el filtro se pueden ver todos tipos con couchs asociados vigentes 
-Agregar capacidad limite en el couch
-Mis solicitudes no anda
-Al agregar solicitud no deja cuando ya solicitaste!
-Cambiar ingresos por usuarios premium
-En los reportes, filtrar al clickear un boton, no automaticamente cuando elegis la fecha
+En el filtro se pueden ver todos tipos con couchs asociados vigentes.
+Agregar capacidad limite en el couch.
+Mis solicitudes no anda.
+Al intentar agregar solicitud no deja cuando ya solicitaste.
+Cambiar ingresos por usuarios premium.
+En los reportes, filtrar al clickear un boton, no automaticamente cuando elegis la fecha.
 Arreglar listado de usuarios nuevos
 
 ### Martes 12 de Julio
